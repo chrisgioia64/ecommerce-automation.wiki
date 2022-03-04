@@ -30,12 +30,14 @@ See [source code](https://github.com/chrisgioia64/ecommerce-automation/blob/mast
 
 ### Search
 ![Search feature]()
+
 A Cucumber feature that performs a search query on the [product page](https://www.automationexercise.com/products) and verifies that certain products do and do not exist in the search results.
 
 See [feature file](https://github.com/chrisgioia64/ecommerce-automation/blob/master/src/test/java/ecommerce/cucumber/search/features/search.feature)
 
 ### Cart Checkout
 ![Cart feature]()
+
 A Cucumber feature that goes through different user flows for a logged-in user adding products of varying quantities to a cart and then checking out.
 Ideally, we would like this to depend upon the registration module but currently we log in as a user that is guaranteed to exist.
 
